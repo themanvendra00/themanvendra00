@@ -1,22 +1,22 @@
 {
   "username": "themanvendra00",
-  "generated_at": "2026-11-27T16:43:03Z",
+  "generated_at": "2026-11-28T15:35:19Z",
   "range": {
     "start": "2025-11-23",
+    "end": "2026-11-28"
+  },
+  "total_contributions": 108,
+  "active_days": 53,
+  "avg_per_active_day": 2.0,
+  "current_streak": {
+    "length": 31,
+    "start": "2026-10-28",
     "end": "2026-11-27"
   },
-  "total_contributions": 107,
-  "active_days": 52,
-  "avg_per_active_day": 2.1,
-  "current_streak": {
-    "length": 30,
-    "start": "2026-10-28",
-    "end": "2026-11-26"
-  },
   "longest_streak": {
-    "length": 30,
+    "length": 31,
     "start": "2026-10-28",
-    "end": "2026-11-26"
+    "end": "2026-11-27"
   },
   "best_day": {
     "date": "2026-03-28",
@@ -73,7 +73,7 @@
     },
     {
       "month": "2026-11",
-      "total": 35
+      "total": 36
     }
   ],
   "days": [
@@ -1924,6 +1924,11 @@
     },
     {
       "date": "2026-11-27",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-11-28",
       "count": 0,
       "level": 0
     }
